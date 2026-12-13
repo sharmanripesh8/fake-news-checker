@@ -1,0 +1,7 @@
+ipykernel
+pandas
+scikit-learn
+nltk
+streamlit
+altair==4.0
+standard-imghdr
